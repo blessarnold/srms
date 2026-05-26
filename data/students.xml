@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+  <student>
+    <id>STU001</id>
+    <firstname>Amara</firstname>
+    <lastname>Nakato</lastname>
+    <email>amara.nakato@kyu.ac.ug</email>
+    <phone>+256701234567</phone>
+    <course>Computer Science</course>
+    <year>3</year>
+    <gpa>3.75</gpa>
+    <gender>Female</gender>
+    <dob>2002-04-15</dob>
+    <address>Kampala, Nakasero, Uganda</address>
+    <status>Active</status>
+    <registered_at>2024-09-01 08:30:00</registered_at>
+  </student>
+  <student>
+    <id>STU002</id>
+    <firstname>Brian</firstname>
+    <lastname>Ochieng</lastname>
+    <email>brian.ochieng@kyu.ac.ug</email>
+    <phone>+256712345678</phone>
+    <course>Information Technology</course>
+    <year>2</year>
+    <gpa>3.50</gpa>
+    <gender>Male</gender>
+    <dob>2003-11-22</dob>
+    <address>Entebbe, Uganda</address>
+    <status>Active</status>
+    <registered_at>2024-09-01 09:00:00</registered_at>
+  </student>
+  <student>
+    <id>STU003</id>
+    <firstname>Christine</firstname>
+    <lastname>Atim</lastname>
+    <email>christine.atim@kyu.ac.ug</email>
+    <phone>+256723456789</phone>
+    <course>Software Engineering</course>
+    <year>1</year>
+    <gpa>3.90</gpa>
+    <gender>Female</gender>
+    <dob>2004-06-08</dob>
+    <address>Gulu, Uganda</address>
+    <status>Active</status>
+    <registered_at>2024-09-02 10:15:00</registered_at>
+  </student>
+  <student>
+    <id>STU005</id>
+    <firstname>Esther</firstname>
+    <lastname>Namukasa</lastname>
+    <email>esther.namukasa@kyu.ac.ug</email>
+    <phone>+256745678901</phone>
+    <course>Data Science</course>
+    <year>2</year>
+    <gpa>3.60</gpa>
+    <gender>Female</gender>
+    <dob>2003-08-30</dob>
+    <address>Mbarara, Uganda</address>
+    <status>Inactive</status>
+    <registered_at>2024-09-04 14:30:00</registered_at>
+  </student>
+  <student>
+    <id>STU006</id>
+    <firstname>Bless</firstname>
+    <lastname>Arnold</lastname>
+    <email>bbless@kyu.ac.ug</email>
+    <phone>+256767480715</phone>
+    <course>Data Science</course>
+    <year>4</year>
+    <gpa>4.00</gpa>
+    <gender>Male</gender>
+    <dob>2002-08-31</dob>
+    <address>Banda-Kireka</address>
+    <status>Graduated</status>
+    <registered_at>2026-05-25 18:49:22</registered_at>
+  </student>
+  <student>
+    <id>STU007</id>
+    <firstname>Mulungi</firstname>
+    <lastname>Ronald</lastname>
+    <email>mronald@kyu.ac.ug</email>
+    <phone>+256774911172</phone>
+    <course>Artificial Intelligence</course>
+    <year>2</year>
+    <gpa>4.00</gpa>
+    <gender>Male</gender>
+    <dob>2002-09-21</dob>
+    <address>Banda-Kireka</address>
+    <status>Active</status>
+    <registered_at>2023-08-15</registered_at>
+  </student>
+  <student>
+    <id>STU008</id>
+    <firstname>Baluku</firstname>
+    <lastname>Arnold</lastname>
+    <email>barnold@kyu.ac.ug</email>
+    <phone>+256767480715</phone>
+    <course>Cybersecurity</course>
+    <year>3</year>
+    <gpa>3.88</gpa>
+    <gender>Male</gender>
+    <dob>2003-09-20</dob>
+    <address>Banda-Kireka</address>
+    <status>Active</status>
+    <registered_at>2026-05-25 22:12:17</registered_at>
+  </student>
+  <student>
+    <id>STU009</id>
+    <firstname>Bbaale</firstname>
+    <lastname>Samuel</lastname>
+    <email>sbbaale@kyu.ac.ug</email>
+    <phone>+256767480715</phone>
+    <course>Cybersecurity</course>
+    <year>2</year>
+    <gpa>3.88</gpa>
+    <gender>Male</gender>
+    <dob>2004-04-28</dob>
+    <address>Kampala</address>
+    <status>Active</status>
+    <registered_at>2026-05-25 22:12:17</registered_at>
+  </student>
+  <student>
+    <id>STU010</id>
+    <firstname>Okia</firstname>
+    <lastname>Jonathan</lastname>
+    <email>ojonathan@kyu.ac.ug</email>
+    <phone>+256767480342</phone>
+    <course>Computer Science</course>
+    <year>2</year>
+    <gpa>3.90</gpa>
+    <gender>Male</gender>
+    <dob>2004-04-15</dob>
+    <address>Entebbe, Uganda</address>
+    <status>Active</status>
+    <registered_at>2026-05-25 22:43:25</registered_at>
+  </student>
+  <student>
+    <id>STU011</id>
+    <firstname>Muhoozi</firstname>
+    <lastname>Sean</lastname>
+    <email>msean@kyu.ac.ug</email>
+    <phone>+256764977155</phone>
+    <course>Software Engineering</course>
+    <year>3</year>
+    <gpa>3.80</gpa>
+    <gender>Male</gender>
+    <dob>2003-07-25</dob>
+    <address>Wakiso, Uganda</address>
+    <status>Active</status>
+    <registered_at>2026-05-26 06:40:57</registered_at>
+  </student>
+</students>
